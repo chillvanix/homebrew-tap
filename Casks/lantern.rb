@@ -1,8 +1,8 @@
 # Homebrew cask, published in github.com/chillvanix/homebrew-tap as Casks/lantern.rb.
 # The release workflow fills in version and sha256.
 cask "lantern" do
-  version "0.2.4"
-  sha256 "54528ba8e492e7cf7439ef2f7dc55ea46f93f515a2ceb5302841fe5adcc96795"
+  version "0.3.0"
+  sha256 "996ae7dfbae76f5456c5515dfcc551e73c799221ddc0292a864296014dea7592"
 
   url "https://github.com/chillvanix/Lantern/releases/download/v#{version}/Lantern-#{version}.dmg"
   name "Lantern"
